@@ -8,9 +8,10 @@ import Selectfield from "../../components/ui/Selectfield"
 import Button from "../../components/ui/Button"
 import { Plus, Trash2 } from "lucide-react"
 import toast from "react-hot-toast"
-import { useNavigate } from "react-router-dom"
+import { useLocation, useNavigate } from "react-router-dom"
 
 const CreateInvoice = ({existingInvoice,onSave}) => {
+  const location = useLocation()
   const [loading,setLoading] = useState(false)
   // const [existingInvoice,setExistingInvoice] = useState(null)
   const {user} = useAuth() 
