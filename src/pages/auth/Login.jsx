@@ -99,7 +99,7 @@ const handleSubmit = async()=>{
     try {
       const response = await axiosInstance.post(API_PATHS.AUTH.LOGIN,formData)
 
-      console.log(response)
+      // console.log(response)
 
       if (response.status === 200) {
         const {token} = response.data

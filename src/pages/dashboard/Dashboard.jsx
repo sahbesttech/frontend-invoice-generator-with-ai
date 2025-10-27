@@ -23,7 +23,7 @@ const Dashboard = () => {
       try {
         const response = await axiosInstance.get(API_PATHS.INVOICE.GET_ALL_INVOICE)
         const invoices = response.data
-        console.log("invoices data",invoices);
+        // console.log("invoices data",invoices);
         const totalInvoices = invoices.length
         const totalPaid = invoices
           .filter(inv => inv.status === "paid")

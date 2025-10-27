@@ -168,7 +168,7 @@ const Register = () => {
           const data = response.data
           const {token} = data
     
-          console.log(response)
+          // console.log(response)
     
           if (response.status === 201) {
             setSuccess("Account created successfully")

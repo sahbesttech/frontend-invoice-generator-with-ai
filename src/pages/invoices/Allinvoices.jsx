@@ -61,7 +61,7 @@ const Allinvoices = () => {
   }
 
   const handleStatusChange = async (invoice) =>{
-    console.log(invoice)
+    // console.log(invoice)
     setStatusChangeLoading(invoice._id)
     try {
     const newStatus = invoice.status === "paid" ? "unpaid" : "paid"
@@ -80,7 +80,7 @@ const Allinvoices = () => {
   const handleOpenReminderModal = (invoiceId) =>{
     setSelectedInvoiceId(invoiceId)
     setIsReminderModalOpen(true)
-    console.log(invoiceId)
+    // console.log(invoiceId)
   }
 
   const filterInvoices = useMemo(()=>{
